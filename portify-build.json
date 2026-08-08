@@ -1,0 +1,19 @@
+{
+    "targets": [
+        "android",
+        "ios"
+    ],
+    "application_id": "app.portify.yehia_xgxa5",
+    "app_name": "Yehia",
+    "template": "Pocket",
+    "theme": {
+        "accent": "#2563eb",
+        "page": "#e8edf6",
+        "screen": "#ffffff",
+        "ink": "#0f172a",
+        "muted": "#64748b",
+        "surface": "#f1f5f9",
+        "on_accent": "#ffffff",
+        "dark": false
+    }
+}
